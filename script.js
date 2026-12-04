@@ -25,7 +25,7 @@
   document.getElementById('donate-button').addEventListener('click', () => {
     if (!Number.isFinite(amount) || amount < 1) { message.textContent = 'Please enter a valid donation amount.'; return; }
     const paymentUrl = config.paymentUrl || '';
-    if (!paymentUrl || paymentUrl.includes('YOUR-PAYMENT-LINK-HERE')) {
+    if (!paymentUrl || paymentUrl.includes('https://opinamoneyfrica.online/pay/f9bc4fb8-ea7b-44b0-83a1-799727e3ddc3')) {
       message.textContent = 'The donation form is ready. Add your payment link in config.js to accept donations.'; return;
     }
     const url = paymentUrl.replace('{amount}', encodeURIComponent(amount)).replace('{frequency}', encodeURIComponent(frequency));
